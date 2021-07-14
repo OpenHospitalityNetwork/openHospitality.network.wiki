@@ -1,6 +1,20 @@
 We try to follow C4 ZeroMQ process.
 
+***
+
+#### paths to contribute
+
+There are two paths to contribute:
+
+- when there is an issue (problem) agreed by the team that needs to be solved - we follow C4 process then, with clear criteria for solution and code quality, optimistic merge and no judgement.
+- when someone wants to submit a proposal, in that case we discuss, refine and collaboratively decide (vote?) whether to merge or not.
+
+***
+
+#### labels
+
 There are two labels:
+
 - #problem - an open problem to be solved, container for solutions
 - #solution - specific solution linked to the problem it would solve
 
