@@ -1,9 +1,9 @@
 We follow C4 = Collective Code Construction Contract.
 It is a process that Pieter Hintjens designed/emerged for ZeroMQ community.
 
-[Distilled process](https://rfc.zeromq.org/spec/42/)
-[Process with some explanations](https://zguide.zeromq.org/docs/chapter6/#The-ZeroMQ-Process-C)
-[Some more context](https://peertube.co.uk/videos/watch/61645197-aaeb-4279-b37a-b78c106a8f98)
+- [Distilled process](https://rfc.zeromq.org/spec/42/)
+- [Process with some explanations](https://zguide.zeromq.org/docs/chapter6/#The-ZeroMQ-Process-C)
+- [Some more context](https://peertube.co.uk/videos/watch/61645197-aaeb-4279-b37a-b78c106a8f98)
 
 ***
 
