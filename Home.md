@@ -1,3 +1,3 @@
-Welcome to the fedihospex.github.io wiki!
+Welcome to the Open Hospitality Network wiki!
 
 [[Glossary]]
