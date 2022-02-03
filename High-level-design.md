@@ -48,12 +48,7 @@ In general they come down to:
 - freedom to interact between platforms/communities
 
 Protocols/architectures to review/understand:
-- everything centralized (current hospex landscape)
-- federated (communities _somehow_ cooperate)
-- fully decentralized, P2P (no server infrastructure whatsoever)
-- ActivityPub
-- ScuttleButt, nostr
-- zot
+Check [[Comparison of decentralized protocols]]
 
 ### Profile portability
 (complete with all users connections, history, reputation, etc)
