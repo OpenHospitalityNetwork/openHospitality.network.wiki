@@ -1,5 +1,3 @@
-# High level design
-
 This may be not very well structured, feel free to not read it at all or, even better, to propose some better structure.
 
 [TOC]
