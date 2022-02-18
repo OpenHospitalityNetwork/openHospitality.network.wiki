@@ -17,7 +17,7 @@ There are a few paths to contribute:
 
 ***
 
-#### How to keep the repo in synch with upstream
+#### Keeping the repo in synch with upstream
 
 Mikael does great job with maintaining upstream repo. Keeping both in synch allows us to avoid a lot of work.
 
