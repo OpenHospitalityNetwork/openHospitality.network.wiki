@@ -1,18 +1,28 @@
-This may be not very well structured, feel free to not read it at all or, even better, to propose some better structure.
 
-[TOC]
+- [Problem: current platforms are centralized](#problem-current-platforms-are-centralized)
+- [Solutions](#solutions)
+  - [Profile portability](#profile-portability)
+  - [Communication between platforms](#communication-between-platforms)
+  - [Boundaries between platforms](#boundaries-between-platforms)
+  - [Messaging across platform boundaries](#messaging-across-platform-boundaries)
 
-## Problem: current platforms are centralized => uniformization and power inbalance
 
-### 1. Too much power in boards
+# Problem: current platforms are centralized
+ => uniformization and power imbalance
 
-**Related problems**: users are locked to the platforms - individuals and communities as a whole are trapped, deleted accounts, censorship, "competitive advantage" of a platform based on user base not features, people in position of power are tempted to benefit from the communities: paywalls, sold data, advertisments, addictive methods to catch attention, ...
+(social perspective)
 
-**Related future vision**: fair 'competition' between platforms based on features not users base, evolution of the whole hospex ecosystem, platforms built to serve a specific group of people rather then trying to fullfill needs of all, more people can find a place for themselves in the broad hospex landscape
-
-### 2. Uniformization
+## 1. Uniformization
 
 TBD
+
+## 2. Too much power in boards
+
+**Related problems**: users are locked to the platforms - individuals and communities as a whole are trapped, deleted accounts, censorship, "competitive advantage" of a platform based on user base not features, people in position of power are tempted to benefit from the communities: paywalls, sold data, advertisements, addictive methods to catch attention, ...
+
+**Related future vision**: fair 'competition' between platforms based on features not users base, evolution of the whole hospex ecosystem, platforms built to serve a specific group of people rather then trying to fulfill needs of all, more people can find a place for themselves in the broad hospex landscape
+
+(technical perspective)
 
 ---
 
@@ -41,7 +51,7 @@ TBD
         * ex. reputation?
 
 
-## Solutions 
+# Solutions 
 
 In general they come down to:
 - freedom to move (profile portability) + discoverability of other communities (visibility of existance of offers/requests accross platforms)
@@ -50,7 +60,7 @@ In general they come down to:
 Protocols/architectures to review/understand:
 Check [[Comparison of decentralized protocols]]
 
-### Profile portability
+## Profile portability
 (complete with all users connections, history, reputation, etc)
 
 Github issue: [Easy account migration between instances (nomadic identity)](https://github.com/OpenHospitalityNetwork/fedi-trustroots/issues/65)
@@ -85,7 +95,7 @@ Note: ScuttleButt inability to genuinely delete anything will create an existent
    ... next time, if it worked well :) ...
 -------------------------------------------------------------------
 
-### Communication between platforms
+## Communication between platforms
 How to discover hosting offers/requests on other platforms in the network?
 
 * Github: issue about [Federated search](https://github.com/OpenHospitalityNetwork/OpenHospitalityNetwork.github.io/issues/3) and [Callum's questions](https://github.com/OpenHospitalityNetwork/fedi-trustroots/issues/62#issuecomment-1000326026) under some other issue
@@ -117,7 +127,15 @@ How to discover hosting offers/requests on other platforms in the network?
 
 * ActivityPub S2S
 
-### Boundaries between platforms
+* **Request flow diagram**
+
+Request flow for:
+1. publishing a hosting offer
+2. searching for a host and requesting a stay
+
+<img src="https://user-images.githubusercontent.com/22178949/154943538-420d5f71-e27c-410a-8d13-86ed836be7a9.png" alt="request flow" width="800"/>
+
+## Boundaries between platforms
 Who chooses who to interact with, and how much?
 
 * see [notes from our weekly meeting](https://trello.com/c/ZpKwjtXV/64-coffee-chat-weekly-and-ritualized-aka-meeting#comment-615eb4f4049ab5286c3fcbca), leftovers from 21.10.04
@@ -133,7 +151,7 @@ Who chooses who to interact with, and how much?
 
 * ...
 
-### Messaging accross boundaries
+## Messaging across platform boundaries
 
 * use external messaging service, like phone number
 * ActivityPub C2S, integrates with Mastodon
