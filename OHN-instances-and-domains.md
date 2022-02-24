@@ -19,9 +19,12 @@ Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Currently ac
 
 # Email addresses
 
-* hello@openHospitality.network
-* devops@openHospitality.network
-* support@openHospitality.network
+What are they and where they are used?
+
+* hello@openHospitality.network - OHN github account, ...
+* contact@openHospitality.network - OHN Code of Conduct, ...
+* devops@openHospitality.network - ? currently seems not to be used
+* support@openHospitality.network - ? to be removed
 
 Currently they are delivered to:
 - mariha
