@@ -5,6 +5,10 @@ OHN:
 - [demo.openHospitality.network](https://openHospitality.network) - fedi-trustroots demo app, currently points to dev.sleepy.bike
 - [solid.openHospitality.network](https://solid.openHospitality.network) - demo app built on top of Solid, for Inrupt workshop
 
+Refugees
+- (\*) [refugees.openHospitality.network](https://refugees.openHospitality.network) - we'll work with NGOs to set a platform for people wanting to help Ukrainians 
+- (\*) [dev.refugees.openHospitality.network](https://dev.refugees.openHospitality.network) - 
+
 Bicycle touring community
 - [sleepy.bike](https://sleepy.bike) - currently fedi-trustroots prod deployment for bicycle touring community
 - [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of fedi-trustroots as sleepy.bike
