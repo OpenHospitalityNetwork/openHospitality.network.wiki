@@ -7,7 +7,9 @@ It is a process that emerged with Pieter Hintjens leadership in ZeroMQ community
 
 ***
 
-#### paths to contribute
+### Dev flow
+
+#### Paths to contribute
 
 There are a few paths to contribute:
 
@@ -15,9 +17,38 @@ There are a few paths to contribute:
 - when there is no issue yet but you know the solution - submit an issue, collaboratively refine criteria for a solution, discuss your idea if you'd like to, and then follow C4.
 - when someone wants to submit a proposal, in that case we discuss on a PR, refine and collaboratively decide (vote?) whether to merge or not. Try to avoid this.
 
+
+#### Working with remotes
+
+https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
+```
+# check remote repos
+git remote
+git remote -v
+
+# adding remote repo
+git remote add <remote alias> <url>
+
+git fetch <remote alias>
+git pull --rebase <remote alias>
+git push <remote alias> <branch>
+
+git remote remove <remote alias>
+```
+
+#### General thoughts
+
+Adding here as for the moment.
+
+**How can I easily see the changes?**
+- without opening ide, in the browser
+   - should we auto-deploy each PR somewhere?
+- in my IDE, to play with the code
+   -  since it is not a branch, can not fetch and switch, need to update upstream
+
 ***
 
-#### Keeping the repo in synch with upstream
+### Keeping the repo in synch with upstream
 
 Mikael does great job with maintaining upstream repo. Keeping both in synch allows us to avoid a lot of work.
 
@@ -46,3 +77,5 @@ You may need to force [update package-lock.json](https://stackoverflow.com/quest
 ```
 npm install --package-lock
 ```
+
+***
