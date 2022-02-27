@@ -21,6 +21,8 @@ Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Currently ac
 - mariha
 - weex
 
+PRs can merge anyone from [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers)
+
 # Email addresses
 
 What are they and where they are used?
