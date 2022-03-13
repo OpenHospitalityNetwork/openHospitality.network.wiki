@@ -16,9 +16,11 @@ Bicycle touring community
 Domains are hosted with [NameCheap](https://NameCheap.com). Currently access have:
 - mariha
 - mrkvon
+- suman
 
 Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Currently access have:
 - mariha
+- suman
 - weex
 
 PRs can merge anyone from [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers)
