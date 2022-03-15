@@ -78,4 +78,18 @@ You may need to force [update package-lock.json](https://stackoverflow.com/quest
 npm install --package-lock
 ```
 
+After forced push, others need to reset their local repo to match the remote
+
+```
+git switch master
+
+git fetch
+
+# to reset without preserving local changes
+git reset origin/master --soft
+# to reset while preserving local changes
+git reset origin/master --soft
+```
+
+
 ***
