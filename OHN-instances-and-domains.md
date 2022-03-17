@@ -13,15 +13,18 @@ Bicycle touring community
 - [sleepy.bike](https://sleepy.bike) - currently fedi-trustroots prod deployment for bicycle touring community
 - [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of fedi-trustroots as sleepy.bike
 
-Domains are hosted with [NameCheap](https://NameCheap.com). Currently access have:
+Domains are hosted with [NameCheap](https://NameCheap.com). Access have:
 - mariha
 - mrkvon
 - suman
 
-Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Currently access have:
+Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Access have:
 - mariha
 - suman
 - weex
+
+[Mapbox](https://account.mapbox.com/) account name is `ohn-functional`. Access have:
+- mariha
 
 PRs can merge anyone from [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers)
 
