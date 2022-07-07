@@ -2,16 +2,16 @@
 
 OHN: 
 - [openHospitality.network](https://openHospitality.network) - OHN project website
-- [demo.openHospitality.network](https://openHospitality.network) - fedi-trustroots demo app, currently points to dev.sleepy.bike
-- [solid.openHospitality.network](https://solid.openHospitality.network) - demo app built on top of Solid, for Inrupt workshop
-
-Refugees
-- [refugees.openHospitality.network](https://refugees.openHospitality.network) - we'll work with NGOs to set a platform for Ukrainians and people wanting to help them 
-- [dev.refugees.openHospitality.network](https://dev.refugees.openHospitality.network)
+- [demo.openHospitality.network](https://167.71.9.56/) - fedi-trustroots demo app
+- [solid.openHospitality.network](https://sleepy.bike) - demo app built on top of Solid, for Inrupt workshop, deployed as [sleepy.bike](https://sleepy.bike)
 
 Bicycle touring community
-- [sleepy.bike](https://sleepy.bike) - currently fedi-trustroots prod deployment for bicycle touring community
-- [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of fedi-trustroots as sleepy.bike
+- [sleepy.bike](https://sleepy.bike) - currently ohn+solid prod deployment for bicycle touring community
+- [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of ohn+solid
+
+Refugees - not active any more
+- [refugees.openHospitality.network](https://refugees.openHospitality.network) - we'll work with NGOs to set a platform for Ukrainians and people wanting to help them 
+- [dev.refugees.openHospitality.network](https://dev.refugees.openHospitality.network)
 
 Domains are hosted with [NameCheap](https://NameCheap.com). Access have:
 - mariha
