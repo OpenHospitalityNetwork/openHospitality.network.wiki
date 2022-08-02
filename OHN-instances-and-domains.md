@@ -19,14 +19,17 @@ Domains are hosted with [NameCheap](https://NameCheap.com). Access have:
 - suman
 
 Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Access have:
-- mariha
+- mariha - owner
 - suman
 - weex
 
 [Mapbox](https://account.mapbox.com/) account name is `ohn-functional`. Access have:
 - mariha
 
-PRs can merge anyone from [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers)
+We use [GitHub](https://github.com/OpenHospitalityNetwork) as a code repository. We defined teams for roles based on [C4 process](https://rfc.zeromq.org/spec/42/) with [permissions](https://docs.github.com/en/organizations/managing-access-to-your-organizations-repositories/repository-roles-for-an-organization) as follows:
+- [@administrators](https://github.com/orgs/OpenHospitalityNetwork/teams/administrators) - `admin` access to the repos
+- [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers) - people from this team have write access and can merge PRs, GH permission level `maintain`.
+- [@contributors](https://github.com/orgs/OpenHospitalityNetwork/teams/contributors) - technically, have `write` access too, that was required to let people from that team edit GH issues, but per the process they should not do it. Was `triage` before.
 
 # Email addresses
 
