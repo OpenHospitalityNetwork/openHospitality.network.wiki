@@ -3,7 +3,8 @@ Frequently Asked Questions
 
 #### Not every app has to be decentralized/federated. Is it worth to put the effort in a niche sucha as hospitality exchange? Maybe a centralized platform in the hands of a non-profit organization is "good enough"?
 
-The effort: some extra development, administration of an instance, users/members have to choose an instance
+The effort: some extra development, administration of an instance, users/members have to choose an instance.
+
 The benefits:
 
 * Decentralization allows for specialization and so greater diversity of platforms, both technical and social. 
@@ -18,7 +19,7 @@ The main thing is that whenever it happens, while a single user can easily move 
 
 ---
 
-#### I have a quick question regarding where to go for housing? How does OHN fits in different economy models?
+#### I have a quick question regarding where to go for housing? aka How does OHN fits in different economy models?
 
 It's not that quick question because there is no quick answer. You gave not enough context... and this may be not the best place to ask what you need, I'll try to answer it though.
 
