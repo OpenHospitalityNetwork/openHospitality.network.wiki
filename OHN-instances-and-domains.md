@@ -33,7 +33,7 @@ We use [GitHub](https://github.com/OpenHospitalityNetwork) as a code repository.
 
 # Solid Pods
 
-- [community.sleepy.bike](https://community.sleepy.bike) sleepy.bike default SOLID pod location. Access have:
+[community.sleepy.bike](https://community.sleepy.bike) sleepy.bike default SOLID pod location. Access have:
 - mrkvon
 - mariha
 
