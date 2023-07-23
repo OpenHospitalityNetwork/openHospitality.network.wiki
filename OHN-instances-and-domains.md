@@ -31,6 +31,12 @@ We use [GitHub](https://github.com/OpenHospitalityNetwork) as a code repository.
 - [@maintainers](https://github.com/orgs/OpenHospitalityNetwork/teams/maintainers) - people from this team have write access and can merge PRs, GH permission level `maintain`.
 - [@contributors](https://github.com/orgs/OpenHospitalityNetwork/teams/contributors) - technically, have `write` access too, that was required to let people from that team edit GH issues, but per the process they should not do it. Was `triage` before.
 
+# Solid Pods
+
+- [community.sleepy.bike](https://community.sleepy.bike) sleepy.bike default SOLID pod location. Access have:
+- mrkvon
+- mariha
+
 # Email addresses
 
 What are they and where they are used?
