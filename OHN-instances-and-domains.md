@@ -34,7 +34,6 @@ What are they and where they are used?
 Domains are hosted with [NameCheap](https://NameCheap.com). Access have:
 - mariha
 - mrkvon
-- suman
 
 Deployments are hosted by [DigitalOcean](https://DigitalOcean.com). Access have:
 - mariha - owner
