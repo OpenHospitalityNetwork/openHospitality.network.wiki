@@ -1,3 +1,5 @@
+Good overview of decentralised social ecosystem, by protocols and topics can be found in [bluesky community resources](https://gitlab.com/bluesky-community1/decentralized-ecosystem/-/blob/master/README.md)
+
 Here we gather information about different decentralized protocols.
 
 ## Architectures review
