@@ -52,7 +52,7 @@ We use [GitHub](https://github.com/OpenHospitalityNetwork) as a code repository.
 - mariha
 - chagai
 
-Fediverse is reached by sleepybike@fosstodon.org and [ohn@floss.social](https://floss.social/@ohn). Access have:
+Fediverse is reached by sleepybike@floss.social and [ohn@floss.social](https://floss.social/@ohn). Access have:
 - tanja
 - mariha
 
