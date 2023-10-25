@@ -5,8 +5,8 @@ OHN:
 - [solid.openHospitality.network](https://sleepy.bike) - demo app built on top of Solid, for Inrupt workshop, previously deployed as [sleepy.bike](https://sleepy.bike)
 
 Bicycle touring community
-- [sleepy.bike](https://sleepy.bike) - prod deployment for bicycle touring community, built on top of Solid
-- [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of sleepy.bike
+- [sleepy.bike](https://sleepy.bike) - prod deployment for bicycle touring community, built on top of Solid (hosted on github pages)
+- [dev.sleepy.bike](https://dev.sleepy.bike) - dev deployment of sleepy.bike (hosted on vercel.app)
 
 Not active any more
 - [demo.openHospitality.network](https://167.71.9.56/) - fedi-trustroots demo app
@@ -15,9 +15,19 @@ Not active any more
 
 # Solid Pods
 
-[community.sleepy.bike](https://community.sleepy.bike) sleepy.bike default SOLID pod location. Access have:
-- mrkvon
-- mariha
+[community.sleepy.bike](https://community.sleepy.bike) sleepy.bike default SOLID pod location.
+- hosted on personal server of mrkvon, hosted by [wedos.com](https://wedos.com) in Czech Republic
+- access have:
+  - mrkvon
+  - mariha
+  
+
+[id.notifications.sleepy.bike](https://id.notifications.sleepy.bike) Solid identity of email notifications service, same hosting as the above
+
+# Services
+
+[service.notifications.sleepy.bike](https://service.notifications.sleepy.bike) email notifications service. Hosted on personal server of mrkvon, hosted by [wedos.com](https://wedos.com) in Czech Republic
+
 
 # Email addresses
 
@@ -28,6 +38,7 @@ What are they and where they are used?
 * hello@sleepy.bike - mariha
 * contact@sleepy.bike - mariha
 * support@sleepy.bike - technical support upon joining - michal
+* noreply@notifications.sleepy.bike - email notifications arrive from this address, responses aren't received
 
 # Accounts
 
